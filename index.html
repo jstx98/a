@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NetCAD Elqui · Diseño y cubicación de red UTP</title>
+<meta name="description" content="Herramienta web para trazar, cubicar y presupuestar una red de cableado estructurado UTP Cat 6 (caso Distribuidora Elqui SpA).">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f4c81'/%3E%3Cpath d='M8 22V10l16 12V10' stroke='white' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top noprint">
+  <div class="brand"><span class="logo">N</span><div><b>NetCAD Elqui</b><small>Diseño, cubicación y presupuesto de red UTP</small></div></div>
+  <nav class="tabs">
+    <button data-tab="plano" class="on">1 · Plano y trazado</button>
+    <button data-tab="racks">2 · Racks</button>
+    <button data-tab="cub">3 · Cubicación</button>
+    <button data-tab="pres">4 · Presupuesto</button>
+    <button data-tab="gantt">5 · Gantt</button>
+    <button data-tab="riesgos">6 · Riesgos</button>
+    <button data-tab="inf">7 · Informe</button>
+  </nav>
+  <div class="acts"><button class="btn sm" id="btnExp">Guardar proyecto</button><button class="btn sm" id="btnImp">Abrir…</button><button class="btn sm warn" id="btnReset">Restablecer caso</button><input type="file" id="fileImp" accept=".json" hidden></div>
+</header>
+<main>
+  <section id="tab-plano" class="tab active">
+    <div class="toolbar noprint" id="toolbar"></div>
+    <div class="hint noprint" id="hint"></div>
+    <div class="planogrid">
+      <div class="canvas" id="canvasWrap" data-tool="sel"><svg id="svgPlano" viewBox="0 0 1720 985" preserveAspectRatio="xMidYMid meet"></svg></div>
+      <aside class="panel noprint" id="panelPlano"></aside>
+    </div>
+  </section>
+  <section id="tab-racks" class="tab"></section>
+  <section id="tab-cub" class="tab"></section>
+  <section id="tab-pres" class="tab"></section>
+  <section id="tab-gantt" class="tab"></section>
+  <section id="tab-riesgos" class="tab"></section>
+  <section id="tab-inf" class="tab"></section>
+</main>
+<script src="js/datos.js"></script>
+<script src="js/nucleo.js"></script>
+<script src="js/racks.js"></script>
+<script src="js/plano.js"></script>
+<script src="js/cubicacion.js"></script>
+<script src="js/plan.js"></script>
+<script src="js/informe.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
