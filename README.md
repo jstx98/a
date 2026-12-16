@@ -42,13 +42,3 @@ js/cubicacion.js    cubicación y presupuesto
 js/plan.js          Gantt y riesgos
 js/informe.js       informe técnico
 js/main.js          pestañas y arranque
-docs/               guía de despliegue
-```
-
-## Despliegue
-
-Ver `docs/GUIA_GITHUB_CLOUDFLARE.md`.
-
-## Notas sobre precios
-
-Los precios marcados **referencial** son estimaciones y deben reemplazarse por cotizaciones o precios de tiendas con su fuente. Los precios de retail chileno incluyen IVA; la herramienta los convierte a neto.
